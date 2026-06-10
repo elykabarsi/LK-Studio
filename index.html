@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LK Studio - Realce Sua Beleza Natural</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="logo">
+      <a href="#home">LK Studio</a>
+    </div>
+    
+    <nav class="nav-menu">
+      <a href="#home">home</a>
+      <a href="#sobre">sobre</a>
+      <a href="#servicos">serviços</a>
+      <a href="#profissionais">profissionais</a>
+      <a href="#agendar" class="btn-destaque">agende o seu horário</a>
+    </nav>
+
+    <div class="social-icons">
+      <a href="https://tiktok.com" target="_blank" title="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.17-2.89-.6-4.09-1.51-.15-.11-.29-.24-.42-.37v7.35c.02 1.93-.53 3.91-1.77 5.4-1.61 1.97-4.28 2.92-6.78 2.53-2.61-.34-4.99-2.12-6.06-4.54-1.37-3.03-.61-7.05 1.98-9.27 1.83-1.59 4.38-2.11 6.74-1.47V12.3c-1.12-.42-2.42-.23-3.38.51-.95.7-1.41 1.93-1.16 3.11.23 1.17 1.25 2.11 2.43 2.22 1.41.15 2.82-.73 3.23-2.06.18-.58.21-1.19.19-1.8V.02z"/></svg>
+      </a>
+      <a href="https://instagram.com" target="_blank" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="container section-hero">
+      <div class="hero-text">
+        <h1>LK Studio</h1>
+        <p>
+          No LK Studio, acreditamos que cada detalhe importa. Unimos técnica, modernidade e um olhar apurado para realçar o que há de melhor em você. Em um ambiente exclusivo e planejado para o seu conforto, oferecemos services de alto padrão em cabelos, unhas e estética. Mais do que um salão, um espaço dedicado à sua autoestima.
+        </p>
+        
+        <div class="hero-links">
+          <a href="#agendar" class="link-editorial">agende o seu horário</a>
+          <a href="#servicos" class="link-editorial">os nossos serviços</a>
+          <button onclick="abrirModal()" class="link-editorial-btn">portfólio</button>
+        </div>
+      </div>
+      <div class="hero-image-single">
+        <img src="dentro.jpg" alt="Salão por dentro - LK Studio">
+      </div>
+    </section>
+
+    <section id="sobre" class="container section-about">
+      <div class="about-images">
+        <div class="img-wrapper traseira">
+          <img src="lavagem.jpeg" alt="Experiência no Salão">
+        </div>
+        <div class="img-wrapper frontal">
+          <img src="maquiagem.jpeg" alt="Produtos de Tratamento">
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h2>Sobre</h2>
+        <p>
+          A história do LK Studio é escrita através de cada transformação que realizamos. Fundado com o propósito de elevar o conceito de salão boutique, o estúdio foi idealizado para ser o ponto de encontro entre o bem-estar e a sofisticação. O que começou com uma visão clara de beleza minimalista hoje se materializa em um estabelecimento que prioriza o conforto, a estética apurada e a satisfação absoluta de quem nos visita.
+        </p>
+        <div class="about-links">
+          <a href="#servicos" class="link-editorial">conheça os nossos serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="container section-services">
+      <div class="section-title">
+        <h2>Serviços</h2>
+        <p>Oferecemos o melhor em cuidados pessoais e bem-estar</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="corte.jpeg" alt="Corte de cabelo profissional">
+          </div>
+          <h3>Cortes</h3>
+          <div class="service-price">A partir de R$ 120,00</div>
+          <p>Os cortes são a nossa marka registrada aqui. Nosso time está repleto dos mais diversos e importantes cabeleireiros do Brasil. Tanto para os cortes clássicos quanto os mais modernos.</p>
+          <a href="#agendar" class="btn-card">Agendar</a>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="mechas.jpeg" alt="Mechas e Coloração">
+          </div>
+          <h3>Coloração e mechas</h3>
+          <div class="service-price">A partir de R$ 380,00</div>
+          <p>Essas são com certeza duas grandes especialidades nossa. Algumas dessas técnicas são: coloração com ou sem amônia, mechas com papel, mechas free hands e balayage.</p>
+          <a href="#agendar" class="btn-card">Agendar</a>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="penteado.jpeg" alt="Escova e Penteado">
+          </div>
+          <h3>Escova e penteado</h3>
+          <div class="service-price">A partir de R$ 150,00</div>
+          <p>Do coque sofisticado ao solto despojado. São infinitas possibilidades de estilos de penteados que amamos explorar por aqui para qualquer tipo de evento.</p>
+          <a href="#agendar" class="btn-card">Agendar</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="profissionais" class="container section-professionals">
+      <div class="professionals-text">
+        <h2>Profissionais</h2>
+        <p>
+          A gente sabe o quanto é difícil e importante encontrar um profissional de beleza em que possamos confiar de olhos fechados. Por isso, reunimos talentosos profissionais que trabalham aqui com a gente. Assim, temos a certeza que encontrará o especialista ideal para o seu perfil.
+        </p>
+        <div class="professionals-links">
+          <a href="#agendar" class="btn-card-large">Conhecer Agenda dos Profissionais</a>
+        </div>
+      </div>
+
+      <div class="professionals-grid">
+        <div class="pro-card">
+          <img src="cabeleireira_1.png" alt="Helena Schmidt">
+          <h4>Helena Schmidt</h4>
+          <span>Cortes & Coloração</span>
+        </div>
+        <div class="pro-card">
+          <img src="cabeleireira_2.png" alt="Beatriz Costa">
+          <h4>Beatriz Costa</h4>
+          <span>Estética & Visagismo</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendar" class="container section-booking">
+      <h2>Agende seu horário</h2>
+      
+      <div class="booking-container">
+        <div class="calendar-box">
+          <div class="calendar-header">
+            <span>MÊS: <strong>MAIO</strong></span>
+            <span>ANO: <strong>2026</strong></span>
+          </div>
+          
+          <table class="calendar-table">
+            <thead>
+              <tr>
+                <th>DOM</th>
+                <th>SEG</th>
+                <th>TER</th>
+                <th>QUA</th>
+                <th>QUI</th>
+                <th>SEX</th>
+                <th>SÁB</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 1)">1</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 2)">2</td>
+              </tr>
+              <tr>
+                <td class="dia-ativo" onclick="selecionarDia(this, 3)">3</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 4)">4</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 5)">5</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 6)">6</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 7)">7</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 8)">8</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 9)">9</td>
+              </tr>
+              <tr>
+                <td class="dia-ativo" onclick="selecionarDia(this, 10)">10</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 11)">11</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 12)">12</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 13)">13</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 14)">14</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 15)">15</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 16)">16</td>
+              </tr>
+              <tr>
+                <td class="dia-ativo" onclick="selecionarDia(this, 17)">17</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 18)">18</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 19)">19</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 20)">20</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 21)">21</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 22)">22</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 23)">23</td>
+              </tr>
+              <tr>
+                <td class="dia-ativo" id="default-selected-day" onclick="selecionarDia(this, 24)">24</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 25)">25</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 26)">26</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 27)">27</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 28)">28</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 29)">29</td>
+                <td class="dia-ativo" onclick="selecionarDia(this, 30)">30</td>
+              </tr>
+              <tr>
+                <td class="dia-ativo" onclick="selecionarDia(this, 31)">31</td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+                <td class="empty"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="form-box">
+          <h3 class="form-title">Confirmar Marcação</h3>
+          <div id="data-selecionada-info" class="data-badge">Dia selecionado: 24/05/2026</div>
+          
+          <form id="formulario-reserva" onsubmit="validarAgendamento(event)">
+            <input type="hidden" id="dia-escolhido" value="24">
+
+            <div class="input-group">
+              <label for="campo-nome">O seu Nome Completo</label>
+              <input type="text" id="campo-nome" placeholder="Ex: Elyka Barbosa" required>
+            </div>
+
+            <div class="input-group">
+              <label for="campo-telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="campo-telefone" placeholder="Ex: (00) 00000-0000" required>
+            </div>
+
+            <div class="input-group">
+              <label for="campo-servico">Escolha o Serviço</label>
+              <select id="campo-servico">
+                <option value="Corte">Cortes</option>
+                <option value="Coloracao">Coloração e mechas</option>
+                <option value="Penteado">Escova e penteado</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Confirmar Agendamento</button>
+          </form>
+          
+          <div id="mensagem-sucesso" class="sucesso-box oculto">
+            <h4>Agendamento Realizado!</h4>
+            <p>Sua simulação foi salva com sucesso no sistema local.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; 2026 LK Studio. Projeto Academico de Web Design.</p>
+    <div class="footer-logos" style="display: flex; align-items: center; gap: 20px;">
+      <img src="estacio_logo.png" alt="Logotipo Estácio" style="height: 38px; width: auto; object-fit: contain;">
+    </div>
+  </footer>
+
+  <div id="modal-portfolio" class="modal oculto">
+    <div class="modal-content">
+      <button class="btn-fechar" onclick="fecharModal()">✕</button>
+      <h3>Nosso Portfólio</h3>
+      <p class="modal-subtitle">Trabalhos reais desenvolvidos pela nossa equipe</p>
+      <div class="modal-gallery">
+        <img src="corte.jpeg" alt="Corte realizado">
+        <img src="mechas.jpeg" alt="Coloração realizada">
+        <img src="penteado.jpeg" alt="Penteado finalizado">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
